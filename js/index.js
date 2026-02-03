@@ -1,0 +1,38 @@
+function add() {
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerText = a + b;
+}
+
+function subtract() {
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerText = a - b;
+}
+
+function multiply() {
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+    document.getElementById("result").innerText = a * b;
+}
+
+function divide() {
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+
+    if (b === 0) {
+        document.getElementById("result").innerText = "Cannot divide by zero";
+    } else {
+        document.getElementById("result").innerText = a / b;
+    }
+}
+
+function square() {
+    let a = Number(document.getElementById("num1").value);
+    document.getElementById("result").innerText = a * a;
+}
+
+function cube() {
+    let a = Number(document.getElementById("num1").value);
+    document.getElementById("result").innerText = a * a * a;
+}
